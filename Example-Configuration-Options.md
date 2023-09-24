@@ -1,5 +1,4 @@
 # Obfuscation Mode
-obfuscationMode = "dir"
 
 below example shows directories only obfuscation when obfuscationMode = "dir"
 
