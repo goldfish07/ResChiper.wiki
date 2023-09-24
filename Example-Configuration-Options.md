@@ -21,8 +21,7 @@ below example shows directories only obfuscation when obfuscationMode = "dir"
                                      |res/mipmap-xxxhdpi-v4/ic_launcher_round.webp -> res/a8/ic_launcher_round.webp
 ```
 
-res/mipmap-anydpi-v26 -> res/mipmap-anydpi-v26
-
+below example shows files only obfuscation when obfuscationMode = "file"
 
 ```text
   Directories mapping:                              Files mapping:
