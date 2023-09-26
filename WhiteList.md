@@ -9,7 +9,7 @@ whiteList = [
 
                // Whitelist rules (resource dir to exclude)
                "res/drawable", // drawable dir will not be obfuscated
-               "res/raw", // raw dir will not be obfuscated but files inside res/raw will obfuscate
+               "res/raw", // raw dir will not be obfuscated
 
                // Whitelist rules (resource dir to exclude)
                "res/raw/*", // all files inside raw directory will not be obfuscated      
