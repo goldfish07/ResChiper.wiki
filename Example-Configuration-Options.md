@@ -1,6 +1,6 @@
 # Obfuscation Mode
 
-below example shows directories only obfuscation when obfuscationMode = "dir"
+below example shows directories only obfuscated when obfuscationMode = "dir"
 
 ```text
  Directories mapping:                Files mapping:
@@ -20,7 +20,7 @@ below example shows directories only obfuscation when obfuscationMode = "dir"
                                      |res/mipmap-xxxhdpi-v4/ic_launcher_round.webp -> res/a8/ic_launcher_round.webp
 ```
 
-below example shows files only obfuscation when obfuscationMode = "file"
+below example shows files only obfuscated when obfuscationMode = "file"
 
 ```text
   Directories mapping:                              Files mapping:
