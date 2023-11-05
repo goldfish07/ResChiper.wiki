@@ -82,3 +82,14 @@ whiteList = [
 "*.R.style.EditTextStyle*",
 "*.R.attr.tt_*"
 ```
+
+### Mintegral
+```
+"*.R.string.mbridge*",
+"*.R.layout.mbridge*",
+"*.R.drawable.mbridge*",
+"*.R.anim.mbridge*",
+"*.R.color.mbridge*",
+"*.R.style.mbridge*",
+"*.R.id.mbridge*"
+```
