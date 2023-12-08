@@ -62,6 +62,25 @@ whiteList = [
 "*.R.drawable.tp_*",
 "*.R.layout.tp_*",
 "*.R.id.tp_*"
+
+# Integrate cross promotion, adx
+"*.R.string.cp_*",
+"*.R.drawable.cp_*",
+"*.R.layout.cp_*",
+"*.R.id.cp_ *"
+
+# Integrated travel can winKlevin
+"*.R.anim.klevin_*",
+"*.R.color.klevin_*",
+"*.R.drawable.klevin_*",
+"*.R.id.klevin_*",
+"*.R.layout.klevin_*",
+"*.R.mipmap.klevin_*",
+"*.R.string.klevin_*",
+"*.R.integer.klevin_*",
+"*.R.style.klevin_*",
+"*.R.dimen.klevin_*",
+"*.R.xml.klevin_*"
 ```
 ### Pangle
 ```
